@@ -24,7 +24,7 @@ A reliable driving school may offer different training programmes based on learn
 - Two-Wheeler Training: Develop bike or scooter riding skills, balance, and traffic awareness.
 - Beginner Training: Start with basic vehicle controls and gradually move towards practical road sessions.
 - Driving Test Preparation: Understand test procedures and practise essential driving techniques.
-- 
+
 Importance of Road Safety and Practical Experience
 
 Driving is not just about operating a vehicle. It also involves understanding traffic conditions, maintaining safe distances, using indicators, and responding to unexpected situations. Practical training helps learners develop these skills and become responsible road users.
